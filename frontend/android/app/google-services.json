@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642818994032",
+    "project_id": "trendy-notification",
+    "storage_bucket": "trendy-notification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642818994032:android:9f2d9d4a616f14670629b5",
+        "android_client_info": {
+          "package_name": "com.vivek11550.trendythreads"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-6ibSIkdWYHeCDaeH2Z8MPjkjVBDipfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

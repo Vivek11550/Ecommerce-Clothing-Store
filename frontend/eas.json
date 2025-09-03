@@ -1,0 +1,57 @@
+{
+  "cli": {
+    "version": ">= 3.0.0"
+  },
+  "build": {
+    "preview": {
+      "developmentClient": false,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_APP_BASE_PATH": "https://trendy-threads-app.onrender.com/api",
+        "EXPO_PUBLIC_APP_BACKEND_PUBLIC_PATH": "https://trendy-threads-app.onrender.com/api",
+        "EXPO_PUBLIC_ENCRYPTION_SECRET_KEY": "gdhjklasdfjketsraydtufkuh",
+        "EXPO_PUBLIC_APP_AUTH_PATH": "https://trendy-threads-app.onrender.com/api/auth",
+        "EXPO_PUBLIC_API_PATH": "https://trendy-threads-app.onrender.com/api/public",
+        "EXPO_PUBLIC_X_CSCAPI_KEY": "WlRqbkJiMGtIVnRVVWpTWFgwb242aThwTHRkUVFKT09jQnRoT1RTZg==",
+        "EXPO_PUBLIC_RAZORPAY_KEY_ID": "rzp_test_9INOEDG4P5VP8p",
+        "EXPO_PUBLIC_USER_DATA_KEY": "vbuidewiu",
+        "EXPO_PUBLIC_APP_CHECKOUT_PATH": "https://trendy-threads-app.onrender.com/api/user/checkout",
+        "EXPO_PUBLIC_APP_USER_PATH": "https://trendy-threads-app.onrender.com/api/user",
+        "EXPO_USE_HERMES": "1"
+      }
+    },
+    "dev": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_APP_BASE_PATH": "http://192.168.1.13:6700",
+        "EXPO_PUBLIC_APP_BACKEND_PUBLIC_PATH": "http://192.168.1.13:6700",
+        "EXPO_PUBLIC_ENCRYPTION_SECRET_KEY": "gdhjklasdfjketsraydtufkuh",
+        "EXPO_PUBLIC_APP_AUTH_PATH": "http://192.168.1.13:6700/api/auth",
+        "EXPO_PUBLIC_API_PATH": "http://192.168.1.13:6700/api/public",
+        "EXPO_PUBLIC_APP_USER_PATH": "http://192.168.1.13:6700/api/user",
+        "EXPO_PUBLIC_RAZORPAY_KEY_ID": "zp_test_9INOEDG4P5VP8p",
+        "EXPO_PUBLIC_USER_DATA_KEY": "vbuidewiu",
+        "EXPO_PUBLIC_BACKEND_IP": "192.168.1.13",
+        "EXPO_USE_HERMES": "1"
+      }
+    },
+    "dev-ios": {
+      "developmentClient": true,
+      "ios": {
+        "simulator": true
+      },
+      "env": {
+        "EXPO_PUBLIC_APP_BASE_PATH": "http://192.168.1.13:6700",
+        "EXPO_PUBLIC_APP_BACKEND_PUBLIC_PATH": "http://192.168.1.13:6700",
+        "EXPO_PUBLIC_ENCRYPTION_SECRET_KEY": "gdhjklasdfjketsraydtufkuh",
+        "EXPO_PUBLIC_APP_AUTH_PATH": "http://192.168.1.13:6700/api/auth",
+        "EXPO_PUBLIC_API_PATH": "http://192.168.1.13:6700/api/public",
+        "EXPO_PUBLIC_APP_USER_PATH": "http://192.168.1.13:6700/api/user",
+        "EXPO_PUBLIC_RAZORPAY_KEY_ID": "rzp_test_9INOEDG4P5VP8p",
+        "EXPO_PUBLIC_USER_DATA_KEY": "vbuidewiu",
+        "EXPO_PUBLIC_BACKEND_IP": "192.168.1.13"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<!-- assets/icons/star-small.svg -->
+<svg width="10" height="10" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M12 2L14.39 8.26H21L15.5 12.74L17.89 19L12 14.52L6.11 19L8.5 12.74L3 8.26H9.61L12 2Z"
+    fill="currentColor"
+  />
+</svg>
